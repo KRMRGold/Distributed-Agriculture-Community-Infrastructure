@@ -1,6 +1,6 @@
 # Existing Projects & Research
 
-Nov 16, 2026 · v0.4.1 · exploratory research
+Dec 1, 2026 · v0.5.0 · exploratory research
 
 ## Purpose
 
@@ -41,6 +41,7 @@ A project can fit more than one category. A working project is not automatically
 | Power-resilient nodes | Portable Network Kits, TakNet 2, Zenzeleni, NodeNet, DC Mesh | Solar/battery operation and low-power design examples |
 | Recent community mesh field evidence | NodeNet (Amsterdam), CRISiSLab (Wellington), DC Mesh, OVMesh | Measured delivery, coverage limits, cost, firmware operations, volunteer workload |
 | Community operating models | guifi.net, Zenzeleni, B4RN, Freifunk, Digital Stewards | Governance, staffing, funding, local skills, maintenance, shared support |
+| Environmental field monitoring and mesh operator discovery | Valencia sensor deployment, Mesh America directory | Site selection, gateway overlap, operator discovery and measurement limitations |
 | Research background | 2019 mesh survey, 2022 tractor trial, 2026 LoRaMESH/HaLow trial | Technology comparisons and measured field examples |
 
 ---
@@ -549,6 +550,8 @@ A few technologies can sound similar while solving different problems:
 9. **Power examples need to be read at the right scale.** TakNet 2 documents a specific low-power deployment, while PNK and Zenzeleni show solar/battery approaches. None provides a universal node power budget.
 10. **Field performance and operational reliability are different questions.** NodeNet's 2026 test reported roughly 73% verified delivery and identified coverage, acknowledgements, and volunteer coordination as problems. OVMesh's platform change likewise shows that maintenance effort can drive technology choices.
 
+11. **Coverage estimates, observed activity and successful delivery are distinct metrics.** The Valencia study and Mesh America directory illustrate why these should be recorded separately.
+
 These are research observations, not settled architectural decisions.
 
 ## 12. Useful next research questions
@@ -673,6 +676,32 @@ Source: [GAO-26-107725 — Broadband Deployment: Agencies Should Take Steps to B
 The evidence does not point to one universally best organizational form. It points to a recurring pattern: **local legitimacy and decision-making, explicit operational responsibility, shared access to specialist expertise, and recurring resources for maintenance**. The balance between cooperatives, non-profits, paid operators, and volunteer groups depends on the services being provided and the community's capacity.
 
 For a small early-stage project, the most transferable starting point is not to create a large formal organization immediately. It is to make responsibilities, records, maintenance expectations, and recurring costs explicit from the first deployment, while leaving room to add shared support or paid operations if the network grows.
+
+---
+
+## 14. December 2026 research scan
+
+### Environmental monitoring in Valencia, Spain
+
+**Type:** Published field deployment study (25 November 2026).
+
+Martínez-Peiró and Torres-Curado report 133 operational solar-charged LoRaWAN sensor nodes out of 224 originally planned, near Chelva. Installed branches reached 4.3 km from the observatory; readings were taken every 15 minutes. Two gateways, separated by approximately 250 m, address terrain obstruction and provide overlapping reception, forwarding to a shared server. The reported soil-moisture campaign took place in April–May 2025.
+
+**Why it matters:** Sensor placement reflects soil conditions, radio coverage, solar exposure and maintenance access rather than radio range alone.
+
+**Limitations:** The 5 km design radius and 95% location reliability are link-budget estimates, not measured packet-delivery rates. Gateway redundancy does not establish server redundancy or offline operation. The proposed dryness indicator is a proof of concept, not a validated replacement for operational fire-danger indices.
+
+Source: [Sensors 26(23), 7455](https://www.mdpi.com/1424-8220/26/23/7455).
+
+### Mesh America — State of the Mesh directory
+
+**Type:** Operator/community directory and activity reporting (27 November 2026).
+
+At launch the directory listed 16 community mesh groups in 15 US states: 11 MeshCore-only, one Meshtastic-only and four using both. Entries link to local groups and, where available, public activity monitors. This is useful for finding operators to interview about maintenance and governance.
+
+**Limitations:** Heard-node counts are observation counts, potentially overlapping between regions; they do not establish unique users, ownership, coverage, uptime or successful message delivery. The directory is not a comprehensive census.
+
+Source: [Mesh America launch report](https://meshamerica.com/2026/11/27/state-of-the-mesh-launch/).
 
 ---
 
