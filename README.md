@@ -2,6 +2,11 @@
 
 Hi. This is a working collection of notes, research, and an evolving idea.
 
+**Research overview:** How can local communities retain useful infrastructure when internet connectivity fails? Explore offline-first services, local computing, distributed sensors, resilient networking and agricultural robotics.
+
+**Status:** Research and design ideation; no implemented system is claimed. Start with the design ideation document or the research landscape linked below.
+
+
 ## What this is about
 
 What if a farm or geographically isolated community could keep useful systems running when the internet goes away?
