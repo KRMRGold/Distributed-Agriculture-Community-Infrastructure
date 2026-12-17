@@ -60,3 +60,5 @@ Early exploration / Phase 0. Nothing here should be treated as ready to build. I
 ## Use
 
 These are working notes intended to be read, shared, questioned, summarized, and built on. Reuse them as you see fit, while checking source material and making your own decisions. The documents do not prescribe a single path.
+
+The [CC BY 4.0 license](LICENSE) applies only to original contributions to the extent they are copyrightable and the relevant rights are held by the project author. Referenced third-party works retain their respective rights and licenses.
